@@ -1,0 +1,64 @@
+site_name: "MCP — Model Context Protocol Overview"
+site_description: "Understanding MCP and exploring the art of the possible"
+site_url: "https://hyssh.github.io/quickstart-mcp/"
+repo_url: "https://github.com/hyssh/quickstart-mcp"
+repo_name: "hyssh/quickstart-mcp"
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Understanding MCP:
+    - What is MCP?: 01-what-is-mcp.md
+    - Why MCP Matters: 02-why-mcp-matters.md
+    - Architecture Deep-Dive: 03-mcp-architecture.md
+  - Live Demos:
+    - "Demo 1: Simple MCP Server": 04-demo-simple-server.md
+    - "Demo 2: Azure OpenAI + MCP": 05-demo-azure-integration.md
+  - Ideation:
+    - Art of the Possible: 06-art-of-possible.md
+    - Next Steps: 07-next-steps.md
